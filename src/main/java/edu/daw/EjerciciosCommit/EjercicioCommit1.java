@@ -10,18 +10,17 @@ public class EjercicioCommit1 {
 			numero++;
 			System.out.println(numero);
 		}
-<<<<<<< HEAD
+
 		saluda();
+		saluda2();
 	}
 
 	private static void saluda() {
 		System.out.println("Saludo 1");
-=======
-		saluda2();
+
 	}
 
 	private static void saluda2() {
 		System.out.println("Saludo 2");
->>>>>>> iss_4
 	}
 }
