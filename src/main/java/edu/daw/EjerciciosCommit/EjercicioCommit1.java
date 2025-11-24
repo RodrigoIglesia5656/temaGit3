@@ -3,12 +3,12 @@ package edu.daw.EjerciciosCommit;
 public class EjercicioCommit1 {
 
 	public static void main(String[] args) {
-		ejercicio();
+		int numero = 0;
 
-	}
-
-	private static void ejercicio() {
-		System.out.println("Ejercicio DAW");
+		while (numero < 100) {
+			numero++;
+			System.out.println(numero);
+		}
 
 	}
 
