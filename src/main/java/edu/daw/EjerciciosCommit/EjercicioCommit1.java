@@ -10,8 +10,10 @@ public class EjercicioCommit1 {
 			numero++;
 			System.out.println(numero);
 		}
-
+		saluda2();
 	}
 
-
+	private static void saluda2() {
+		System.out.println("Saludo 2");
+	}
 }
