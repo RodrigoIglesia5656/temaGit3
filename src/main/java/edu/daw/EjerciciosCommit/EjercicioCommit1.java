@@ -3,13 +3,9 @@ package edu.daw.EjerciciosCommit;
 public class EjercicioCommit1 {
 
 	public static void main(String[] args) {
-		ejercicio();
 
+		for (int i = 0; i < 100; i++) {
+			System.out.println(i);
+		}
 	}
-
-	private static void ejercicio() {
-		System.out.println("Ejercicio DAW");
-
-	}
-
 }
